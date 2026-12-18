@@ -35,4 +35,5 @@ python -m http.server 8000
 ## รูปภาพผลการทำงาน (Screenshots / Demo)
 _แนบภาพหน้าจอผลลัพธ์ที่นี่_
 
-`![demo](demo-screenshot.png)`
+<img width="1912" height="1079" alt="Screenshot 2026-12-18 130908" src="https://github.com/user-attachments/assets/11c32eba-c090-4cc6-aebd-f36c388550ae" />
+
