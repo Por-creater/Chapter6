@@ -1,0 +1,6 @@
+# โปรเจกต์นี้เป็นแอปพลิเคชันฝั่งลูกข่าย (Client-Side) ที่ทำงานบนเบราว์เซอร์ทั้งหมด
+# ใช้ TensorFlow.js 1.7.4 และโมเดล Arbitrary Image Stylization ที่โหลดผ่านอินเทอร์เน็ตในไฟล์ index.html
+# จึงไม่มี Python package ที่ต้องติดตั้งเพิ่มเติม
+#
+# หากต้องการรัน local server ใช้ Python มาตรฐานได้เลย:
+#   python -m http.server 8000
